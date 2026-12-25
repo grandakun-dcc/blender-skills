@@ -40,7 +40,7 @@ Blender 5.2 / 5.3 的专业工作流技能集，fork 自 [EL4CTEO/blender-skills
 用 Codex 内置的 skill-installer，从版本 tag 安装到本机技能目录。本机 Codex 读取的是 `~/.agents/skills`，所以 `--dest` 指向那里：
 
 ```powershell
-$tag = 'v2.1.2'
+$tag = 'v2.1.2-dcc'
 $installer = "$env:USERPROFILE\.codex\skills\.system\skill-installer\scripts\install-skill-from-github.py"
 $dest = "$env:USERPROFILE\.agents\skills"
 
@@ -79,5 +79,5 @@ python $installer --repo grandakun-dcc/blender-skills --ref $tag --dest $dest --
 
 ## 版本与上游
 
-- 本仓库对应上游 release `v2.1.2`（插件版本 2.1.2），以 tag 固定技能集合。
+- 本仓库对应上游 release `v2.1.2`（插件版本 2.1.2），以 tag `v2.1.2-dcc` 固定技能集合。
 - 上游仓库：https://github.com/EL4CTEO/blender-skills （MIT License）。
